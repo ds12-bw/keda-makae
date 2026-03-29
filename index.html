@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gourmet Excellence | ประสบการณ์อาหารระดับเวิลด์คลาส</title>
+    
+    <!-- ฟอนต์ที่ให้ความรู้สึกหรูหราและอ่านง่าย -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- พื้นหลังปรับเปลี่ยนตามเมนู -->
+    <div class="bg-overlay" id="bg-overlay"></div>
+    <div class="noise-effect"></div> <!-- เพิ่ม Texture ให้พื้นหลังดูแพงขึ้น -->
+
+    <div class="container">
+        <!-- 1. NAVIGATION BAR (เน้นความชัดเจนและเรียบหรู) -->
+        <header class="main-header">
+            <div class="logo">GOURMET<span>ARTISAN</span></div>
+            <nav class="desktop-nav">
+                <a href="#" class="active">Home</a>
+                <a href="#">Our Menu</a>
+                <a href="#">Chef's Table</a>
+                <a href="#">Reservation</a>
+            </nav>
+            <div class="header-actions">
+                <div class="search-btn"><i class="fas fa-search"></i></div>
+                <div class="cart-btn">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">2</span>
+                </div>
+                <div class="menu-toggle"><i class="fas fa-bars"></i></div> <!-- สำหรับมือถือ -->
+            </div>
+        </header>
+
+        <main class="hero-section">
+            <!-- ตัวหนังสือใหญ่พื้นหลัง (Dynamic Text) -->
+            <div class="bg-text-container">
+                <h1 class="bg-text" id="bg-text">SIGNATURE</h1>
+            </div>
+
+            <div class="main-layout">
+                <!-- 2. LEFT SIDE: Visual Content (จานอาหารและแอนิเมชัน) -->
+                <div class="visual-content">
+                    <div class="plate-zone">
+                        <!-- ของตกแต่งลอยตัว (Floating Ingredients) -->
+                        <div class="floating-item item-1"><img src="https://purepng.com/public/uploads/large/purepng.com-mint-leavesvegetables-leaves-mint-941524712431r9530.png" alt="mint"></div>
+                        <div class="floating-item item-2"><img src="https://www.pngall.com/wp-content/uploads/2016/03/Black-Pepper-PNG-Pic.png" alt="pepper"></div>
+                        
+                        <!-- จานอาหารหลัก (Hero Images) -->
+                        <div class="plate-wrapper">
+                            <img src="images/Global_finance_flat_design_top_0_2.png" class="plate active" id="p0">
+                            <img src="https://pngimg.com/uploads/salad/salad_PNG2816.png" class="plate" id="p1">
+                            <img src="https://pngimg.com/uploads/burger_sandwich/burger_sandwich_PNG4135.png" class="plate" id="p2">
+                        </div>
+
+                        <!-- วงโคจรจางๆ (Visual Path) -->
+                        <div class="orbit-path"></div>
+                    </div>
+                </div>
+
+                <!-- 3. RIGHT SIDE: Sensory & Info Panel -->
+                <div class="info-content">
+                    <div class="top-meta">
+                        <div class="rating-badge">
+                            <i class="fas fa-star"></i>
+                            <span class="rating-val">4.9</span>
+                            <span class="rating-count">(1.2k Reviews)</span>
+                        </div>
+                        <div class="price-tag" id="food-price">$85.00</div>
+                    </div>
+
+                    <h2 class="food-title" id="food-title">Classic Wagyu Ribeye</h2>
+                    
+                    <!-- คำบรรยายที่กระตุ้นประสาทสัมผัส (Sensory Description) -->
+                    <p class="food-desc" id="food-desc">
+                        สัมผัสความนุ่มละลายในปากของเนื้อวากิวพรีเมียมระดับ A5 ที่ย่างด้วยไฟอ่อนจนหอมกรุ่น เสิร์ฟพร้อมซอสไวน์แดงสูตรลับและทรัฟเฟิลบด
+                    </p>
+
+                    <!-- ข้อมูลสุขภาพ (Health Context) -->
+                    <div class="nutrition-grid">
+                        <div class="nutri-card">
+                            <span class="label">Calories</span>
+                            <strong id="kcal">540</strong><small>kcal</small>
+                        </div>
+                        <div class="nutri-card">
+                            <span class="label">Protein</span>
+                            <strong id="protein">42g</strong>
+                        </div>
+                        <div class="nutri-card">
+                            <span class="label">Carbs</span>
+                            <strong id="carbs">12g</strong>
+                        </div>
+                        <div class="nutri-card">
+                            <span class="label">Fat</span>
+                            <strong id="fat">28g</strong>
+                        </div>
+                    </div>
+
+                    <!-- ข้อมูลเชฟและการันตี (Chef's Profile) -->
+                    <div class="chef-profile">
+                        <div class="chef-avatar">
+                            <img src="https://i.pravatar.cc/150?u=chef1" alt="Chef">
+                        </div>
+                        <div class="chef-details">
+                            <strong>Master Chef Jean-Pierre</strong>
+                            <span>ประสบการณ์ 15 ปี จาก Michelin Star Paris</span>
+                        </div>
+                    </div>
+
+                    <!-- Call to Action (CTA Buttons) -->
+                    <div class="cta-group">
+                        <button class="btn-primary">Order Now <i class="fas fa-arrow-right"></i></button>
+                        <button class="btn-secondary">Book a Table</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- 4. BOTTOM NAVIGATION (Menu Selection) -->
+        <footer class="bottom-navigation">
+            <div class="menu-items-wrapper">
+                <div class="nav-item active" onclick="changeMenu(0)">
+                    <div class="nav-img"><img src="https://pngimg.com/uploads/steak/steak_PNG13.png" alt="Steak"></div>
+                    <div class="nav-text">
+                        <strong>Signature Steak</strong>
+                        <span>Wagyu A5 Series</span>
+                    </div>
+                </div>
+                <div class="nav-item" onclick="changeMenu(1)">
+                    <div class="nav-img"><img src="https://pngimg.com/uploads/salad/salad_PNG2816.png" alt="Salad"></div>
+                    <div class="nav-text">
+                        <strong>Organic Green</strong>
+                        <span>Farm to Table</span>
+                    </div>
+                </div>
+                <div class="nav-item" onclick="changeMenu(2)">
+                    <div class="nav-img"><img src="https://pngimg.com/uploads/burger_sandwich/burger_sandwich_PNG4135.png" alt="Burger"></div>
+                    <div class="nav-text">
+                        <strong>King Monster</strong>
+                        <span>Truffle Cheese</span>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- GSAP Animation Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
